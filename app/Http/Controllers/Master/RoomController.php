@@ -42,8 +42,10 @@ class RoomController extends Controller
         return back()->with('success', 'Data ruangan berhasil diperbarui.');
     }
 
-    public function destroy(Room $room): RedirectResponse
+    public function destroy(Request $request, Room $room): RedirectResponse
     {
+        abort_unless($request->user()->can('master.delete'), 403, 'Anda tidak memiliki hak akses untuk menghapus data master.');
+
         if ($room->tickets()->exists()) {
             return back()->with('error', 'Ruangan tidak dapat dihapus karena telah memiliki riwayat tiket.');
         }

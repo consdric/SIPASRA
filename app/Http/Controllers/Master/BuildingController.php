@@ -39,8 +39,10 @@ class BuildingController extends Controller
         return back()->with('success', 'Data gedung berhasil diperbarui.');
     }
 
-    public function destroy(Building $building): RedirectResponse
+    public function destroy(Request $request, Building $building): RedirectResponse
     {
+        abort_unless($request->user()->can('master.delete'), 403, 'Anda tidak memiliki hak akses untuk menghapus data master.');
+
         if ($building->rooms()->exists()) {
             return back()->with('error', 'Gedung tidak dapat dihapus karena masih memiliki ruangan terhubung.');
         }

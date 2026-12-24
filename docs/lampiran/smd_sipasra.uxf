@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>8</zoom_level>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>0</x>
+      <y>88</y>
+      <w>608</w>
+      <h>32</h>
+    </coordinates>
+    <panel_attributes>bg=light_gray
+fontsize=14
+STATE MACHINE DIAGRAM — SIKLUS HIDUP TIKET PENGADUAN (SIPASRA)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLSpecialState</id>
+    <coordinates>
+      <x>288</x>
+      <y>144</y>
+      <w>16</w>
+      <h>16</h>
+    </coordinates>
+    <panel_attributes>type=initial</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>288</x>
+      <y>152</y>
+      <w>112</w>
+      <h>72</h>
+    </coordinates>
+    <panel_attributes>submitAduan()
+[berkas foto valid]</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;70.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLState</id>
+    <coordinates>
+      <x>192</x>
+      <y>208</y>
+      <w>208</w>
+      <h>56</h>
+    </coordinates>
+    <panel_attributes>Menunggu Verifikasi
+--
+entry / terbitkanNomorTiketUnik()
+do / tungguPemeriksaanHelpdesk()</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>392</x>
+      <y>224</y>
+      <w>200</w>
+      <h>112</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+verifikasiTiket()
+[data tidak valid / ditolak]
+/ catatAlasanPenolakan()</panel_attributes>
+    <additional_attributes>10.0;10.0;80.0;10.0;80.0;120.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLState</id>
+    <coordinates>
+      <x>376</x>
+      <y>320</y>
+      <w>176</w>
+      <h>48</h>
+    </coordinates>
+    <panel_attributes>Ditolak
+--
+entry / simpanAlasanPenolakan()</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>456</x>
+      <y>360</y>
+      <w>24</w>
+      <h>72</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;70.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLSpecialState</id>
+    <coordinates>
+      <x>448</x>
+      <y>416</y>
+      <w>24</w>
+      <h>24</h>
+    </coordinates>
+    <panel_attributes>type=final</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>120</x>
+      <y>256</y>
+      <w>168</w>
+      <h>88</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+verifikasiTiket()
+[diterima]
+/ tentukanPrioritas(),
+  tugaskanTeknisi()</panel_attributes>
+    <additional_attributes>190.0;10.0;190.0;40.0;10.0;40.0;10.0;90.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLState</id>
+    <coordinates>
+      <x>56</x>
+      <y>328</y>
+      <w>216</w>
+      <h>56</h>
+    </coordinates>
+    <panel_attributes>Sedang Ditangani
+--
+entry / catatPenugasanTeknisi()
+do / perbaikanFisikFasilitas()</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>160</x>
+      <y>376</y>
+      <w>160</w>
+      <h>88</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+uploadBuktiPenyelesaian()
+[foto tuntas &lt;= 5MB]
+/ rekamWaktuSelesai()</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;90.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLState</id>
+    <coordinates>
+      <x>72</x>
+      <y>448</y>
+      <w>184</w>
+      <h>48</h>
+    </coordinates>
+    <panel_attributes>Selesai
+--
+entry / simpanBuktiPengerjaan()</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>160</x>
+      <y>488</y>
+      <w>24</w>
+      <h>56</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLSpecialState</id>
+    <coordinates>
+      <x>152</x>
+      <y>528</y>
+      <w>24</w>
+      <h>24</h>
+    </coordinates>
+    <panel_attributes>type=final</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>

@@ -38,8 +38,10 @@ class FacilityTypeController extends Controller
         return back()->with('success', 'Data jenis fasilitas berhasil diperbarui.');
     }
 
-    public function destroy(FacilityType $facilityType): RedirectResponse
+    public function destroy(Request $request, FacilityType $facilityType): RedirectResponse
     {
+        abort_unless($request->user()->can('master.delete'), 403, 'Anda tidak memiliki hak akses untuk menghapus data master.');
+
         if ($facilityType->tickets()->exists()) {
             return back()->with('error', 'Jenis fasilitas tidak dapat dihapus karena telah memiliki riwayat tiket.');
         }

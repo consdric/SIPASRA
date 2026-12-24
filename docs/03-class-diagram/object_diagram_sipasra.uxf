@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>9</zoom_level>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>27</x>
+      <y>18</y>
+      <w>855</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>bg=light_gray
+fontsize=14
+OBJECT DIAGRAM — SNAPSHOT SISTEM PENGADUAN FASILITAS KAMPUS (SIPASRA)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>45</x>
+      <y>90</y>
+      <w>225</w>
+      <h>99</h>
+    </coordinates>
+    <panel_attributes>mhs1 : Mahasiswa
+--
+id = 101
+name = "Bachtiar Rifai"
+email = "bachtiar@unindra.ac.id"
+nim = "2023435001"
+prodi = "Teknik Informatika"</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>342</x>
+      <y>90</y>
+      <w>216</w>
+      <h>99</h>
+    </coordinates>
+    <panel_attributes>hd1 : Helpdesk
+--
+id = 201
+name = "Rezha Pramudia"
+email = "rezha.helpdesk@kampus.id"
+nip = "19880112001"</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>621</x>
+      <y>90</y>
+      <w>216</w>
+      <h>99</h>
+    </coordinates>
+    <panel_attributes>tk1 : Teknisi
+--
+id = 301
+name = "Syahrul Ramadhan"
+email = "syahrul.teknisi@kampus.id"
+nip = "122133144"</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>
