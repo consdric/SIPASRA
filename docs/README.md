@@ -25,6 +25,7 @@ Kelompok 1:
 | [`07-figma`](07-figma) | Desain antarmuka (Figma) |
 | [`08-pengujian`](08-pengujian) | Laporan dan skenario pengujian |
 | [`09-hasil-sistem`](09-hasil-sistem) | Tangkapan layar hasil sistem |
+| [`10-presentasi`](10-presentasi) | Slide presentasi proyek (PPTX dan PDF) |
 | [`lampiran`](lampiran) | Dokumen pendukung lainnya |
 
 Diagram berformat `.uxf` dibuka dengan [UMLet](https://www.umlet.com/). Berkas `.docx` dan `.pptx` tidak dapat dipratinjau di GitHub, jadi perlu diunduh.
